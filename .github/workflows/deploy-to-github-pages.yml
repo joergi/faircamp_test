@@ -47,7 +47,7 @@ jobs:
           faircamp --build-dir ../fc_web
           ls -lah ../fc_web
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: ls-lah
         run: ls -lah
       - name: Upload artifact
